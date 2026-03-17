@@ -39,7 +39,7 @@ amazon-us-marketplace-performance-analysis/
 ├── README.md
 │
 ├── data/
-│   └── amazon_us_marketplace_raw_data.xlsx
+│   └── amazon_us_marketplace_raw_data.csv
 │
 ├── powerbi/
 │   ├── amazon_us_marketplace_performance_analysis.pbix
